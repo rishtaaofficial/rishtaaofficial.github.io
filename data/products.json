@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Birthday Surprise Box",
+    "category": "Birthday",
+    "price": 499,
+    "description": "Mini teddy, chocolates, rose and greeting card.",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700&fit=crop"
+  },
+  {
+    "name": "Together Forever Box",
+    "category": "Anniversary",
+    "price": 499,
+    "description": "Photo frame, chocolates and a heartfelt note.",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700&fit=crop"
+  },
+  {
+    "name": "Wedding Wishes",
+    "category": "Wedding",
+    "price": 699,
+    "description": "Keepsake mugs and a wishes card.",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700&fit=crop"
+  },
+  {
+    "name": "Date Night Mini",
+    "category": "Casual Date",
+    "price": 449,
+    "description": "Sweet treats and a thoughtful note.",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700&fit=crop"
+  },
+  {
+    "name": "Bestie Box",
+    "category": "Friendship",
+    "price": 399,
+    "description": "Bracelet, chocolates and friendship card.",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700&fit=crop"
+  },
+  {
+    "name": "Just Because Box",
+    "category": "Just Because",
+    "price": 349,
+    "description": "Candle, sweet treats and a note.",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700&fit=crop"
+  }
+]
