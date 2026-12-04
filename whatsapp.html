@@ -1,0 +1,1 @@
+{{- $number := .site.Params.whatsapp | replaceRE "[^0-9]" "" -}}{{- $message := .message | default "Hello Rishtaa!" -}}https://wa.me/{{ $number }}?text={{ $message | urlquery }}

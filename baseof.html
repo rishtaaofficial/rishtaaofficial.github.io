@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ .Site.Params.tagline }}. Thoughtful gift hampers for every occasion in Kolkata.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  {{ $style := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ .Site.Home.RelPermalink }}"><span class="brand-name">{{ .Site.Params.brand }}</span><span class="brand-tagline">{{ .Site.Params.tagline }}</span></a>
+  <nav><a href="#collection">Our gifts</a><a href="#occasions">Occasions</a><a href="#help">Gift help</a></nav>
+  <a class="header-cta" href="{{ partial "whatsapp.html" (dict "site" .Site "message" "Hello Rishtaa! I'd like to explore your gifts.") }}" target="_blank" rel="noopener">Chat with us ↗</a>
+</header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer class="site-footer"><a class="brand" href="#"><span class="brand-name">{{ .Site.Params.brand }}</span><span class="brand-tagline">{{ .Site.Params.tagline }}</span></a><p>{{ .Site.Params.footerNote }} · {{ .Site.Params.location }}</p><div><a href="{{ .Site.Params.instagram }}" target="_blank" rel="noopener">Instagram ↗</a><a href="{{ partial "whatsapp.html" (dict "site" .Site "message" "Hello Rishtaa!") }}" target="_blank" rel="noopener">WhatsApp ↗</a></div><small>© {{ now.Year }} {{ .Site.Params.brand }}. All rights reserved.</small></footer>
+</body></html>

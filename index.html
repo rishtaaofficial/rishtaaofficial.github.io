@@ -1,0 +1,65 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">THOUGHTFUL GIFTING · KOLKATA</p>
+    <h1>{{ .Site.Params.heroTitle }}</h1>
+    <p class="hero-text">{{ .Site.Params.heroText }}</p>
+    <a class="button button-dark" href="#collection">{{ .Site.Params.heroButton }} <span>↗</span></a>
+    <p class="hero-note">Small gestures. Lasting feelings.</p>
+  </div>
+  <div class="hero-art">
+    <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=90" alt="Thoughtfully wrapped gift hamper">
+    <div class="hero-sticker">A little<br>joy, wrapped<br>with love ♡</div>
+  </div>
+</section>
+
+<section class="intro-strip">
+  <span>CURATED WITH CARE</span><span>♡</span><span>MADE FOR YOUR PEOPLE</span><span>♡</span><span>BEAUTIFULLY GIFTED</span>
+</section>
+
+<section class="section" id="collection">
+  <div class="section-heading">
+    <div><p class="eyebrow">THE RIShTAA EDIT</p><h2>Gifts worth remembering.</h2></div>
+    <p>Thoughtful little surprises for all the people and moments that matter.</p>
+  </div>
+  <div class="product-grid">
+    {{ range where .Site.Data.products "active" true }}
+      <article class="product-card">
+        <a class="product-image" href="{{ partial "whatsapp.html" (dict "site" $.Site "message" (printf "Hello Rishtaa! I'm interested in the %s (₹%v)." .name .price)) }}" target="_blank" rel="noopener">
+          <img src="{{ .image }}" alt="{{ .name }}" loading="lazy">
+          {{ with .tag }}<span class="product-tag">{{ . }}</span>{{ end }}
+        </a>
+        <div class="product-info">
+          <p class="product-category">{{ .category }}</p>
+          <h3>{{ .name }}</h3>
+          <p class="product-description">{{ .description }}</p>
+          <div class="product-bottom"><strong>₹{{ .price }}</strong><a href="{{ partial "whatsapp.html" (dict "site" $.Site "message" (printf "Hello Rishtaa! I'd like to order or know more about the %s." .name)) }}" target="_blank" rel="noopener">Enquire ↗</a></div>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+  <p class="small-note">Prices shown are starting/sample prices. Final price and availability will be confirmed on WhatsApp.</p>
+</section>
+
+<section class="occasion-section" id="occasions">
+  <div class="section-heading">
+    <div><p class="eyebrow">SHOP BY MOMENT</p><h2>What are we celebrating?</h2></div>
+    <p>Choose an occasion. We’ll help you find the feeling.</p>
+  </div>
+  <div class="occasion-grid">
+    {{ range .Site.Data.occasions }}
+      <a class="occasion-card" href="{{ partial "whatsapp.html" (dict "site" $.Site "message" .message) }}" target="_blank" rel="noopener">
+        <span class="occasion-emoji">{{ .emoji }}</span><span><strong>{{ .name }}</strong><small>{{ .subtitle }}</small></span><span class="arrow">↗</span>
+      </a>
+    {{ end }}
+  </div>
+</section>
+
+<section class="consult-section" id="help">
+  <div class="consult-mark">♡</div>
+  <p class="eyebrow">NEED A LITTLE HELP?</p>
+  <h2>Not sure what to gift?</h2>
+  <p>{{ .Site.Params.consultText }}</p>
+  <a class="button button-light" href="{{ partial "whatsapp.html" (dict "site" .Site "message" "Hello Rishtaa! I need help choosing a gift. Can you suggest something?") }}" target="_blank" rel="noopener">Get a gift suggestion on WhatsApp ↗</a>
+</section>
+{{ end }}

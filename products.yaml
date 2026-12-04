@@ -1,0 +1,42 @@
+- name: "Birthday Surprise Box"
+  category: "Birthday"
+  price: 499
+  description: "A cheerful little box with a mini teddy, chocolates, an artificial rose and a birthday note."
+  image: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85"
+  tag: "Bestseller"
+  active: true
+- name: "Together Forever Box"
+  category: "Anniversary"
+  price: 499
+  description: "A romantic keepsake hamper with a photo frame, chocolates and a heartfelt message card."
+  image: "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=85"
+  tag: "Made for two"
+  active: true
+- name: "Bestie Box"
+  category: "Friendship"
+  price: 399
+  description: "A fun friendship hamper with a bracelet, chocolates and a little note for your favourite person."
+  image: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=85"
+  tag: "Feel-good gift"
+  active: true
+- name: "Wedding Wishes Hamper"
+  category: "Wedding"
+  price: 699
+  description: "A graceful gift box with a pair of keepsake mugs, a greeting card and elegant packaging."
+  image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85"
+  tag: "For the big day"
+  active: true
+- name: "Just Because Box"
+  category: "Just Because"
+  price: 349
+  description: "A small surprise with a candle, sweet treats and a note to brighten an ordinary day."
+  image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=85"
+  tag: "A little surprise"
+  active: true
+- name: "Date Night Mini"
+  category: "Casual Date"
+  price: 449
+  description: "A cosy mini hamper for a date night, with treats and thoughtful finishing touches."
+  image: "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85"
+  tag: "Date-night pick"
+  active: true
